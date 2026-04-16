@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insurance - Your Protection Partner</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span data-en="Insurance" data-es="Seguros">Insurance</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link" data-en="Home" data-es="Inicio">Home</a></li>
+                    <li><a href="#services" class="nav-link" data-en="Services" data-es="Servicios">Services</a></li>
+                    <li><a href="#about" class="nav-link" data-en="About" data-es="Acerca de">About</a></li>
+                    <li><a href="#contact" class="nav-link" data-en="Contact" data-es="Contacto">Contact</a></li>
+                </ul>
+                <div class="lang-toggle">
+                    <button id="langBtn" class="lang-btn">
+                        <i class="fas fa-globe"></i>
+                        <span class="lang-text">EN</span>
+                    </button>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <div class="hero-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span data-en="Trusted Since 2020" data-es="Confiable Desde 2020">Trusted Since 2020</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span data-en="Your Complete Insurance Solution" data-es="Su Solución de Seguros Completa">Your Complete Insurance Solution</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        <span data-en="Professional insurance services tailored to protect what matters most to you and your family." data-es="Servicios de seguros profesionales adaptados para proteger lo que más le importa a usted y su familia.">Professional insurance services tailored to protect what matters most to you and your family.</span>
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-phone"></i>
+                            <span data-en="Get Quote" data-es="Obtener Cotización">Get Quote</span>
+                        </a>
+                        <a href="#services" class="btn btn-secondary">
+                            <i class="fas fa-th-large"></i>
+                            <span data-en="View Services" data-es="Ver Servicios">View Services</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="hero-image-container">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Insurance Protection" class="hero-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-en="Contact Us" data-es="Contáctenos">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3 data-en="Address" data-es="Dirección">Address</h3>
+                            <p>6151 SW 8th St<br>Miami FL 33144</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3 data-en="Phone" data-es="Teléfono">Phone</h3>
+                            <p><a href="tel:7866714590">786 671 4590</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3 data-en="Email" data-es="Correo Electrónico">Email</h3>
+                            <p><a href="mailto:mrodriguez@sebandainsurance.com">mrodriguez@sebandainsurance.com</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" data-en-placeholder="Your Name" data-es-placeholder="Su Nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" data-en-placeholder="Your Email" data-es-placeholder="Su Correo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone" data-en-placeholder="Your Phone" data-es-placeholder="Su Teléfono">
+                        </div>
+                        <div class="form-group">
+                            <select id="service" name="service" required>
+                                <option value="" data-en="Select Service" data-es="Seleccionar Servicio">Select Service</option>
+                                <option value="auto" data-en="Auto Insurance" data-es="Seguro de Auto">Auto Insurance</option>
+                                <option value="home" data-en="Home Insurance" data-es="Seguro de Hogar">Home Insurance</option>
+                                <option value="health" data-en="Health Insurance" data-es="Seguro de Salud">Health Insurance</option>
+                                <option value="business" data-en="Business Insurance" data-es="Seguro de Negocio">Business Insurance</option>
+                                <option value="life" data-en="Life Insurance" data-es="Seguro de Vida">Life Insurance</option>
+                                <option value="renters" data-en="Renters Insurance" data-es="Seguro de Inquilino">Renters Insurance</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" data-en-placeholder="Your Message" data-es-placeholder="Su Mensaje" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary"><span data-en="Send Message" data-es="Enviar Mensaje">Send Message</span></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title" data-en="Our Insurance Services" data-es="Nuestros Servicios de Seguros">Our Insurance Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 data-en="Auto Insurance" data-es="Seguro de Auto">Auto Insurance</h3>
+                    <p data-en="Complete vehicle coverage with competitive rates and excellent service." data-es="Cobertura vehicular completa con tasas competitivas y excelente servicio.">Complete vehicle coverage with competitive rates and excellent service.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 data-en="Home Insurance" data-es="Seguro de Hogar">Home Insurance</h3>
+                    <p data-en="Protect your home and belongings with comprehensive coverage plans." data-es="Proteja su hogar y pertenencias con planes de cobertura integrales.">Protect your home and belongings with comprehensive coverage plans.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 data-en="Health Insurance" data-es="Seguro de Salud">Health Insurance</h3>
+                    <p data-en="Quality healthcare coverage for you and your family's wellbeing." data-es="Cobertura de atención médica de calidad para el bienestar de usted y su familia.">Quality healthcare coverage for you and your family's wellbeing.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 data-en="Business Insurance" data-es="Seguro de Negocio">Business Insurance</h3>
+                    <p data-en="Protect your business with comprehensive commercial insurance solutions." data-es="Proteja su negocio con soluciones de seguros comerciales integrales.">Protect your business with comprehensive commercial insurance solutions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 data-en="Life Insurance" data-es="Seguro de Vida">Life Insurance</h3>
+                    <p data-en="Secure your family's future with comprehensive life insurance plans." data-es="Asegure el futuro de su familia con planes de seguro de vida integrales.">Secure your family's future with comprehensive life insurance plans.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 data-en="Renters Insurance" data-es="Seguro de Inquilino">Renters Insurance</h3>
+                    <p data-en="Affordable coverage for renters to protect personal property." data-es="Cobertura asequible para inquilinos para proteger propiedad personal.">Affordable coverage for renters to protect personal property.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 data-en="About Insurance" data-es="Acerca de Seguros">About Insurance</h2>
+                    <p data-en="We are your trusted insurance partner, committed to providing comprehensive coverage solutions that protect what matters most to you and your family." data-es="Somos su socio de seguros de confianza, comprometidos en proporcionar soluciones de cobertura integrales que protegen lo que más le importa a usted y su familia.">We are your trusted insurance partner, committed to providing comprehensive coverage solutions that protect what matters most to you and your family.</p>
+                    <p data-en="With years of experience serving communities in Texas and Florida, we understand your unique needs and work with multiple carriers to find the best coverage at competitive rates." data-es="Con años de experiencia sirviendo a comunidades en Texas y Florida, entendemos sus necesidades únicas y trabajamos con múltiples aseguradoras para encontrar la mejor cobertura a tasas competitivas.">With years of experience serving communities in Texas and Florida, we understand your unique needs and work with multiple carriers to find the best coverage at competitive rates.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-label" data-en="Happy Clients" data-es="Clientes Felices">Happy Clients</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label" data-en="Insurance Plans" data-es="Planes de Seguros">Insurance Plans</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label" data-en="Years Experience" data-es="Años de Experiencia">Years Experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Insurance</span>
+                    </div>
+                    <p data-en="Your trusted insurance partner in Miami, providing comprehensive coverage and exceptional service." data-es="Su socio de seguros de confianza en Miami, proporcionando cobertura integral y servicio excepcional.">Your trusted insurance partner in Miami, providing comprehensive coverage and exceptional service.</p>
+                </div>
+                <div class="footer-section">
+                    <h3 data-en="Quick Links" data-es="Enlaces Rápidos">Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-en="Contact Info" data-es="Información de Contacto">Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 6151 SW 8th St Miami FL 33144</p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:7866714590">786 671 4590</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:mrodriguez@sebandainsurance.com">mrodriguez@sebandainsurance.com</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3 data-en="Follow Us" data-es="Síguenos">Follow Us</h3>
+                    <div class="footer-social">
+                        <a href="https://facebook.com/Sebanda-Insurance-83" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/sebandainsurance83" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Insurance. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="insurance-script.js"></script>
+</body>
+</html>
